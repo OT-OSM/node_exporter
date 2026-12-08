@@ -23,7 +23,7 @@
 
 - name: Move binary to /usr/local/bin
   ansible.builtin.copy:
-    src: "/tmp/node_exporter_extract/node_exporter-{{ node_exporter_version }}.{{ node_exporter_arch }}/node_exporter"
+    src: "/tmp/node_exporter_extract/node_exporter-{{ node_exporter_version }}.linux-{{ node_exporter_arch }}/node_exporter"
     dest: /usr/local/bin/node_exporter
     mode: "0755"
     owner: root
